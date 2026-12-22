@@ -150,47 +150,38 @@ SQL · Python · Power BI
 </p>
 
 <!-- ----------------------------------------------------Footer--------------------------------------------------------------------- -->
-
 ---
 
 <h2 align="center">LET'S CONNECT</h2>
 
 <table width="100%">
 <tr>
-<td align="center" width="25%" height="120" bgcolor="#EAF2FB">
-<br/>
-<b>EMAIL</b>
+<td align="center" width="25%">
+<img src="https://img.shields.io/badge/EMAIL-17365D?style=for-the-badge" width="170"/>
 <br/><br/>
 ankitbaech@gmail.com
-<br/><br/>
 </td>
 
-<td align="center" width="25%" height="120" bgcolor="#DCEBFA">
-<br/>
-<b>LINKEDIN</b>
-<br/><br/>
+<td align="center" width="25%">
 <a href="https://www.linkedin.com/in/ankitsign/">
+<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" width="170"/>
+<br/><br/>
 ankitsign
 </a>
-<br/><br/>
 </td>
 
-<td align="center" width="25%" height="120" bgcolor="#EAF2FB">
-<br/>
-<b>INSTAGRAM</b>
-<br/><br/>
+<td align="center" width="25%">
 <a href="https://www.instagram.com/ankitksign/">
+<img src="https://img.shields.io/badge/INSTAGRAM-C13584?style=for-the-badge&logo=instagram&logoColor=white" width="170"/>
+<br/><br/>
 ankitksign
 </a>
-<br/><br/>
 </td>
 
-<td align="center" width="25%" height="120" bgcolor="#DCEBFA">
-<br/>
-<b>PROFILE VISITORS</b>
+<td align="center" width="25%">
+<img src="https://img.shields.io/badge/PROFILE_VISITORS-17365D?style=for-the-badge"/>
 <br/><br/>
-<img src="https://visitor-badge.laobi.icu/badge?page_id=ankitkumar.ankitkumar&left_text=Visitors&right_color=17365D" alt="Visitors"/>
-<br/><br/>
+<img src="https://visitor-badge.laobi.icu/badge?page_id=ankitkumar.ankitkumar&left_text=Visitors&right_color=17365D"/>
 </td>
 </tr>
 </table>
