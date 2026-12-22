@@ -58,6 +58,76 @@
 
 
 
+<h2 align="center">FEATURED PROJECTS</h2>
+
+<p align="center">
+  <i>End-to-end analytics projects demonstrating practical business problem-solving</i>
+</p>
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">01. FMCG S&OP ANALYTICS</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/END--TO--END-PROJECT-17365D?style=flat-square"/>
+</p>
+
+**Business Objective**
+
+Develop an integrated analytics solution to evaluate sales performance, inventory, production, forecasting and operational efficiency.
+
+**Technology Stack**
+
+- Python & Pandas
+- AWS S3
+- PostgreSQL & SQL
+- Power BI & DAX
+
+<p align="center">
+  <a href="https://github.com/MrAnkitk/FMCG-SOP-Analytics">
+    <img src="https://img.shields.io/badge/EXPLORE_PROJECT-17365D?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3 align="center">02. E-COMMERCE ANALYTICS</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/BUSINESS-CASE_STUDY-17365D?style=flat-square"/>
+</p>
+
+**Business Objective**
+
+Analyze e-commerce data to identify business performance patterns and generate actionable insights.
+
+**Technology Stack**
+
+- SQL
+- Python
+- Data Analysis
+- Power BI
+
+<p align="center">
+  <a href="https://github.com/MrAnkitk">
+    <img src="https://img.shields.io/badge/EXPLORE_PROJECTS-17365D?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
+
+</td>
+</tr>
+</table>
+
+---
+
+<p align="center">
+  <b>More projects and business case studies coming soon.</b>
+</p>
+
+
 
 
 
