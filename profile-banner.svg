@@ -1,0 +1,43 @@
+
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="320">
+      <stop stop-color="#10243E"/>
+      <stop offset="1" stop-color="#1D4774"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="320" rx="12" fill="url(#bg)"/>
+
+  <circle cx="1050" cy="130" r="190" fill="#FFFFFF" opacity="0.035"/>
+  <circle cx="1100" cy="150" r="125" stroke="#8DB9E8" stroke-opacity="0.2" stroke-width="2"/>
+
+  <g opacity="0.65" stroke="#8DB9E8" stroke-width="2">
+    <path d="M790 250H1150"/>
+    <path d="M790 205H1150" stroke-opacity=".3"/>
+    <path d="M790 160H1150" stroke-opacity=".3"/>
+    <path d="M790 115H1150" stroke-opacity=".3"/>
+  </g>
+
+  <g fill="#79B8F5">
+    <rect x="825" y="190" width="35" height="60" rx="4"/>
+    <rect x="880" y="155" width="35" height="95" rx="4"/>
+    <rect x="935" y="125" width="35" height="125" rx="4"/>
+    <rect x="990" y="95" width="35" height="155" rx="4"/>
+    <rect x="1045" y="65" width="35" height="185" rx="4"/>
+  </g>
+
+  <path d="M815 170L890 135L945 105L1000 75L1060 45L1120 25"
+        stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"
+        stroke-linejoin="round" opacity=".85"/>
+
+  <text x="75" y="105" fill="#8DB9E8" font-family="Arial" font-size="19" letter-spacing="4">DATA ANALYTICS PORTFOLIO</text>
+
+  <text x="75" y="170" fill="#FFFFFF" font-family="Arial" font-size="54" font-weight="700">ANKIT KUMAR</text>
+
+  <text x="78" y="215" fill="#D8E8F8" font-family="Arial" font-size="24">Data Analyst | Business Analytics</text>
+
+  <path d="M78 245H420" stroke="#6EA9E5" stroke-width="3"/>
+
+  <text x="78" y="278" fill="#C4D7EA" font-family="Arial" font-size="16" letter-spacing="1.5">SQL  •  PYTHON  •  POWER BI  •  EXCEL</text>
+</svg>
