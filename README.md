@@ -179,8 +179,7 @@ SQL · Python · Power BI
 
 <br/><br/>
 
-<img src="https://visitor-badge.laobi.icu/badge?page_id=MrAnkitk.MrAnkitk&left_text=Visitors&right_color=17365D" alt="Profile Visitors"/>
-
+<img src="https://visitor-badge.laobi.icu/badge?page_id=ankitkumar.ankitkumar&left_text=Visitors&right_color=17365D" alt="Profile Visitors"/>
 </div>
 
 
