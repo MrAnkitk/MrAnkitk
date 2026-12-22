@@ -149,25 +149,6 @@ SQL · Python · Power BI
 <b>More analytics projects coming soon.</b>
 </p>
 
-<!-- ----------------------------------------------------Activity--------------------------------------------------------------------- -->
-
-<h2 align="center">GITHUB ACTIVITY</h2>
-
-<p align="center">
-  <i>My development activity and open-source journey</i>
-</p>
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=MrAnkitk&show_icons=true&hide_border=true&title_color=17365D&icon_color=3B82F6&text_color=334155&bg_color=FFFFFF" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MrAnkitk&layout=compact&hide_border=true&title_color=17365D&text_color=334155&bg_color=FFFFFF" />
-
-<br/>
-
-<img width="95%" src="https://streak-stats.demolab.com?user=MrAnkitk&theme=default&hide_border=true&ring=3B82F6&fire=17365D&currStreakLabel=17365D" />
-
-</div>
 <!-- ----------------------------------------------------Footer--------------------------------------------------------------------- -->
 ---
 <div align="center">
@@ -196,3 +177,4 @@ SQL · Python · Power BI
 
 </div>
 
+<!-- ----------------------------------------------------END--------------------------------------------------------------------- -->
