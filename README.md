@@ -1,6 +1,6 @@
 
 <div align="center">
-  <img src="assets/profile-banner.svg" width="100%" alt="Ankit Kumar - Data Analyst Portfolio"/>
+  <img src="./profile-banner.svg" width="100%" alt="Ankit Kumar - Data Analyst Portfolio"/>
 </div>
 <!-- PROFILE HEADER -->
 
