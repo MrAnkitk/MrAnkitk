@@ -153,20 +153,25 @@ SQL · Python · Power BI
 
 ---
 
+---
+
 <div align="center">
 
-<h2>CONNECT WITH ME</h2>
+<h2>CONTACT INFORMATION</h2>
 
 <p>
-  <a href="mailto:ankitbaech@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/ankitsign/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://www.instagram.com/ankitksign/">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-  </a>
+  <img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white"/>
+  ankitbaech@gmail.com
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/>
+  linkedin.com/in/ankitsign
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white"/>
+  instagram.com/ankitksign
 </p>
 
 <br/>
@@ -174,12 +179,12 @@ SQL · Python · Power BI
 <b>Thanks for visiting my portfolio!</b>
 
 <br/>
-
 <i>Turning Data into Decisions.</i>
 
 <br/><br/>
 
 <img src="https://visitor-badge.laobi.icu/badge?page_id=ankitkumar.ankitkumar&left_text=Visitors&right_color=17365D" alt="Profile Visitors"/>
+
 </div>
 
 
