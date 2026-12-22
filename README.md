@@ -1,9 +1,9 @@
 
-<div align="center">
-  <img src="./profile-banner.svg" width="100%" alt="Ankit Kumar - Data Analyst Portfolio"/>
-</div>
-<!-- PROFILE HEADER -->
 
+<!-- PROFILE HEADER -->
+<div align="center">
+  <img src="./profile-banner.svg" width="100%" alt="Ankit Kumar - Data Analyst Portfolio" />
+</div>
 <!-- ----------------------------------------------------Skills Section-------------------------------------------------------------- -->
 <div align="center">
 
