@@ -149,7 +149,7 @@ SQL · Python · Power BI
 <b>More analytics projects coming soon.</b>
 </p>
 
-<!-- ----------------------------------------------------END------------------------------------------------------------------------ -->
+<!-- ----------------------------------------------------Activity--------------------------------------------------------------------- -->
 
 <h2 align="center">GITHUB ACTIVITY</h2>
 
@@ -168,14 +168,17 @@ SQL · Python · Power BI
 <img width="95%" src="https://streak-stats.demolab.com?user=MrAnkitk&theme=default&hide_border=true&ring=3B82F6&fire=17365D&currStreakLabel=17365D" />
 
 </div>
-
+<!-- ----------------------------------------------------Footer--------------------------------------------------------------------- -->
 ---
-
 <div align="center">
 
 **Thanks for visiting my portfolio!**
 
 *Turning Data into Decisions.*
+
+<br/>
+
+![Visitor Map](https://visitor-badge.laobi.icu/badge?page_id=ankitkumar.ankitkumar)
 
 </div>
 
