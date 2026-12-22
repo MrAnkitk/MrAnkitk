@@ -4,6 +4,7 @@
 </div>
 <!-- PROFILE HEADER -->
 
+<!-- ----------------------------------------------------Skills Section-------------------------------------------------------------- -->
 <div align="center">
 
 <h2 align="center">TECHNICAL EXPERTISE</h2>
@@ -164,6 +165,7 @@ Analyze e-commerce data to identify business performance patterns and generate a
 
 
 
+<!-- ----------------------------------------------------END------------------------------------------------------------------------ -->
 
 
 ## Ankit Kumar
