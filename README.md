@@ -153,39 +153,40 @@ SQL · Python · Power BI
 
 ---
 
----
+<h2 align="center">LET'S CONNECT</h2>
+
+<table align="center" width="85%">
+<tr>
+<td align="center" width="33%">
+<b>EMAIL</b>
+<br/><br/>
+ankitbaech@gmail.com
+</td>
+<td align="center" width="33%">
+<b>LINKEDIN</b>
+<br/><br/>
+ankitsign
+</td>
+<td align="center" width="33%">
+<b>INSTAGRAM</b>
+<br/><br/>
+ankitksign
+</td>
+</tr>
+</table>
+
+<br/>
 
 <div align="center">
 
-<h2>CONTACT INFORMATION</h2>
+**Thank you for exploring my portfolio.**
 
-<p>
-  <img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white"/>
-  ankitbaech@gmail.com
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/>
-  linkedin.com/in/ankitsign
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white"/>
-  instagram.com/ankitksign
-</p>
-
-<br/>
-
-<b>Thanks for visiting my portfolio!</b>
-
-<br/>
-<i>Turning Data into Decisions.</i>
+<sub>Data Analytics · Business Intelligence · Continuous Learning</sub>
 
 <br/><br/>
 
-<img src="https://visitor-badge.laobi.icu/badge?page_id=ankitkumar.ankitkumar&left_text=Visitors&right_color=17365D" alt="Profile Visitors"/>
+<img src="https://visitor-badge.laobi.icu/badge?page_id=ankitkumar.ankitkumar&left_text=Portfolio%20Visitors&right_color=17365D" alt="Portfolio Visitors"/>
 
 </div>
-
 
 <!-- ----------------------------------------------------END--------------------------------------------------------------------- -->
