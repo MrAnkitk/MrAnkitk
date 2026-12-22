@@ -1,4 +1,7 @@
-## Ankit Kumar
+<!-- PROFILE HEADER -->
+
+<div align="center">
+Ankit Kumar
 
 Data Analyst | Business Analytics | Economics Graduate
 
@@ -7,6 +10,7 @@ Transforming data into actionable business insights through analytics, statistic
 📍 India | 📊 Data Analytics | 💼 Open to Opportunities
 
 ![Visitor Map](https://visitor-badge.laobi.icu/badge?page_id=ankitkumar.ankitkumar)
+</div>
 
 I am an Economics graduate aspiring to build a career in Data Analytics and Business Intelligence.
 
