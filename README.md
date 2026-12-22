@@ -1,7 +1,7 @@
 <!-- PROFILE HEADER -->
 
 <div align="center">
-Ankit Kumar
+## Ankit Kumar
 
 Data Analyst | Business Analytics | Economics Graduate
 
@@ -66,15 +66,8 @@ A business analytics case study focused on exploring e-commerce data and extract
 
 ## Connect With Me
 
-- **GitHub:** [@MrAnkitk](https://github.com/MrAnkitk)
-- **LinkedIn:** Add your LinkedIn profile URL
-- **Email:** ankitbaech@gmail.com
-
----
-
-*Always learning. Always analysing. Always improving.*
 - **Email**: ankitbaech@gmail.com
 - **LinkedIn**: [linkedin.com/in/ankitsign](https://www.linkedin.com/in/ankitsign/)  
 - **Instagram**: [instagram.com/ankitksign](https://www.instagram.com/ankitksign/)
 
-**Feel free to connect with me! I'm always open to discussing new projects, ideas, or opportunities to collaborate.**
+</div>
