@@ -130,6 +130,38 @@ Analyze e-commerce data to identify business performance patterns and generate a
 
 
 
+<h2 align="center">PROJECT DASHBOARDS</h2>
+
+<p align="center">
+  <i>A visual representation of my analytical work</i>
+</p>
+
+<h3 align="center">FMCG S&OP — Executive Dashboard</h3>
+
+<p align="center">
+  <img src="./fmcg-dashboard.png" width="95%" alt="FMCG Executive Dashboard"/>
+</p>
+
+<p align="center">
+  <a href="https://github.com/MrAnkitk/FMCG-SOP-Analytics">
+    <img src="https://img.shields.io/badge/VIEW_SOURCE_CODE-17365D?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
+
+<hr/>
+
+<h3 align="center">E-Commerce — Business Analytics Dashboard</h3>
+
+<p align="center">
+  <img src="./ecommerce-dashboard.png" width="95%" alt="E-Commerce Analytics Dashboard"/>
+</p>
+
+<p align="center">
+  <a href="https://github.com/MrAnkitk">
+    <img src="https://img.shields.io/badge/VIEW_PROJECTS-17365D?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
+
 
 
 
