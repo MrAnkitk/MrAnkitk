@@ -153,9 +153,6 @@ SQL · Python · Power BI
 
 ---
 
-
----
-
 <h2 align="center">LET'S CONNECT</h2>
 
 <table width="100%">
@@ -206,7 +203,6 @@ ankitksign
 
 <sub>Data Analytics · Business Intelligence · Continuous Learning</sub>
 
-</div>
 </div>
 
 <!-- ----------------------------------------------------END--------------------------------------------------------------------- -->
