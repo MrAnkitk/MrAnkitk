@@ -150,12 +150,14 @@ SQL · Python · Power BI
 </p>
 
 <!-- ----------------------------------------------------Footer--------------------------------------------------------------------- -->
+
 ---
+
 <div align="center">
 
-<h2 align="center">CONNECT WITH ME</h2>
+<h2>CONNECT WITH ME</h2>
 
-<p align="center">
+<p>
   <a href="mailto:ankitbaech@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
@@ -167,14 +169,19 @@ SQL · Python · Power BI
   </a>
 </p>
 
-<p align="center">
-  <b>Thanks for visiting my portfolio!</b>
-  <br/>
-  <i>Turning Data into Decisions.</i>
-  <br/><br/>
-  ![Visitor Map](https://visitor-badge.laobi.icu/badge?page_id=MrAnkitk.MrAnkitk)
-</p>
+<br/>
+
+<b>Thanks for visiting my portfolio!</b>
+
+<br/>
+
+<i>Turning Data into Decisions.</i>
+
+<br/><br/>
+
+<img src="https://visitor-badge.laobi.icu/badge?page_id=MrAnkitk.MrAnkitk&left_text=Visitors&right_color=17365D" alt="Profile Visitors"/>
 
 </div>
+
 
 <!-- ----------------------------------------------------END--------------------------------------------------------------------- -->
