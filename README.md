@@ -6,7 +6,6 @@
 
 <div align="center">
 
-
 <h2 align="center">TECHNICAL EXPERTISE</h2>
 
 <p align="center">
@@ -56,7 +55,7 @@
 </tr>
 </table>
 
-
+<!-- ----------------------------------------------------Project Section-------------------------------------------------------------- -->
 
 <h2 align="center">FEATURED PROJECTS</h2>
 
