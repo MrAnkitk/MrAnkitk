@@ -1,38 +1,74 @@
-## 🚀 About Me
-I am ✨ Ankit Shrivastava ✨, a recent Economics graduate (Jan 2026) from IGNOU with a strong passion for transforming raw data into strategic business insights. With practical, ground-level experience as an MIS Executive in wholesale operations, I have hands-on expertise in managing operational workflows, automating daily reporting, handling invoices, and ensuring seamless data accuracy. 
+## Ankit Kumar
 
-My background in Economics helps me look beyond raw numbers to understand core business drivers and financial metrics. Currently, I’m building end-to-end data analytics projects, sharpening my statistical modeling, and creating dashboards that solve operational problems. Let’s connect to explore data-driven business strategies together!
+Data Analyst | Business Analytics | Economics Graduate
+
+Transforming data into actionable business insights through analytics, statistical thinking, and business intelligence.
+
+📍 India | 📊 Data Analytics | 💼 Open to Opportunities
 
 ![Visitor Map](https://visitor-badge.laobi.icu/badge?page_id=ankitkumar.ankitkumar)
 
-## 🛠 Skills
+I am an Economics graduate aspiring to build a career in Data Analytics and Business Intelligence.
 
-* **Programming & Querying:** SQL, Python (Pandas, NumPy, Matplotlib, Seaborn)
-* **Business Intelligence & Visualization:** Power BI (DAX, Data Modeling), Advanced Excel (Pivot Tables, Power Query, VLOOKUP/XLOOKUP)
-* **Core Competencies:** Data Cleaning & Transformation, Exploratory Data Analysis (EDA), Descriptive & Inferential Statistics, Operational Reporting (MIS), ETL
-* **Tools & Workflow:** GitHub, Microsoft Fabric, Gen AI
+I have hands-on experience working with data cleaning, ETL workflows, SQL analysis, business reporting, and interactive dashboard development.
 
-## 🔭 My Interests
-* **Business & Financial Analytics:** Understanding market dynamics, unit economics, and operational trends.
-* **Data Visualization & Storytelling:** Crafting intuitive, interactive dashboards that drive actionable decisions.
-* **Process Automation:** Streamlining repetitive reporting tasks to boost organizational efficiency.
+I enjoy solving business problems using data and translating complex information into meaningful insights.
 
-## 🎓 **Education**  
-**Bachelor of Arts (Economics)**  
-*Indira Gandhi National Open University, New Delhi* | Jan 2023 - Jan 2026
-- **Key Focus Areas:**  
-  - Econometric Modeling  
-  - Business Analytics Frameworks  
-  - Operations & Supply Chain Management  
-  - Problem Solving
+---
 
-## **🏅 Certifications**
-- **Tata - GenAI Powered Data Analytics Job Simulation** by Forage (Jul 2025)
-- **Power BI for Data Professionals** by Simplilearn (Jul 2025)
-- **SQL (Intermediate) Certificate** by HackerRank (Jun 2025) 
-- **Career Essentials in Data Analysis** by Microsoft and LinkedIn (Sep 2024)
+## Technical Skills
 
-## **📫 How to Reach Me**
+| Category | Technologies |
+|---|---|
+| Data Analysis | Excel, Python, SQL |
+| Data Visualization | Power BI, DAX |
+| Database | PostgreSQL |
+| Cloud & Data | AWS S3, Microsoft Fabric |
+| Tools | Jupyter Notebook, pgAdmin, Jira |
+| Fundamentals | Business Statistics, Data Analytics |
+
+---
+
+## Featured Projects
+
+### 01. FMCG Sales & Operations Planning Analytics
+
+**Tech Stack:** Python, SQL, PostgreSQL, AWS S3, Power BI
+
+An end-to-end analytics project covering data ingestion, ETL processing, data warehousing, business analysis, and executive dashboard reporting.
+
+[View Project →](https://github.com/MrAnkitk/FMCG-SOP-Analytics)
+
+### 02. E-Commerce Data Analytics
+
+**Tech Stack:** SQL, Python, Power BI
+
+A business analytics case study focused on exploring e-commerce data and extracting meaningful business insights.
+
+[Explore Projects →](https://github.com/MrAnkitk)
+
+---
+
+## What I Focus On
+
+- Data Cleaning & Transformation
+- SQL-Based Business Analysis
+- KPI Development & Reporting
+- Business Intelligence Dashboards
+- Exploratory Data Analysis
+- Statistical Analysis
+
+---
+
+## Connect With Me
+
+- **GitHub:** [@MrAnkitk](https://github.com/MrAnkitk)
+- **LinkedIn:** Add your LinkedIn profile URL
+- **Email:** ankitbaech@gmail.com
+
+---
+
+*Always learning. Always analysing. Always improving.*
 - **Email**: ankitbaech@gmail.com
 - **LinkedIn**: [linkedin.com/in/ankitsign](https://www.linkedin.com/in/ankitsign/)  
 - **Instagram**: [instagram.com/ankitksign](https://www.instagram.com/ankitksign/)
