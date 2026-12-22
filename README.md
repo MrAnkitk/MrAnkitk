@@ -153,39 +153,38 @@ SQL · Python · Power BI
 
 ---
 
-<h2 align="center">LET'S CONNECT</h2>
 
-<table align="center" width="85%">
+<table align="center" width="100%">
 <tr>
-<td align="center" width="33%">
+<td align="center" bgcolor="#EAF2FB" width="33%">
+<br/>
 <b>EMAIL</b>
 <br/><br/>
 ankitbaech@gmail.com
+<br/><br/>
 </td>
-<td align="center" width="33%">
+
+<td align="center" bgcolor="#DCEBFA" width="33%">
+<br/>
 <b>LINKEDIN</b>
 <br/><br/>
+<a href="https://www.linkedin.com/in/ankitsign/">
 ankitsign
+</a>
+<br/><br/>
 </td>
-<td align="center" width="33%">
+
+<td align="center" bgcolor="#E8EDF5" width="33%">
+<br/>
 <b>INSTAGRAM</b>
 <br/><br/>
+<a href="https://www.instagram.com/ankitksign/">
 ankitksign
+</a>
+<br/><br/>
 </td>
 </tr>
 </table>
-
-<br/>
-
-<div align="center">
-
-**Thank you for exploring my portfolio.**
-
-<sub>Data Analytics · Business Intelligence · Continuous Learning</sub>
-
-<br/><br/>
-
-<img src="https://visitor-badge.laobi.icu/badge?page_id=ankitkumar.ankitkumar&left_text=Portfolio%20Visitors&right_color=17365D" alt="Portfolio Visitors"/>
 
 </div>
 
